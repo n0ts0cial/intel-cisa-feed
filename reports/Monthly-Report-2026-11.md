@@ -720,7 +720,7 @@ Technical details for each identified CVE, including product impact, CVSS enrich
 
 **notes:** https://support.sap.com/en/my-support/knowledge-base/security-notes-news/bulletin-2025.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-42884
 
-**nistReferences:** https://me.sap.com/notes/3660969 | https://url.sap/sapsecuritypatchday | https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-42884
+**nistReferences:** https://me.sap.com/notes/3660969 | https://url.sap/sapsecuritypatchday | https://onapsis.com/blog/cve-2025-42884-sap-netweaver-jndi-injection-rce/ | https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-42884
 
 ---
 ### cveID: CVE-2026-76466
