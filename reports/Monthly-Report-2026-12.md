@@ -444,6 +444,8 @@ Technical details for each identified CVE, including product impact, CVSS enrich
 
 **notes:** https://cmslr.carel.com/documents/d/global/202673_security_advisory ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-149358
 
+**nistReferences:** https://cmslr.carel.com/documents/d/global/202673_security_advisory | https://www.acn.gov.it/portale/w/d5a7aad7-c573-6919-99c8-f0c7fd2c4812
+
 ---
 ### cveID: CVE-2026-152654
 
